@@ -1,1 +1,1 @@
-{"reportName":"Playwright — Allure Report","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":33,"unknown":0,"total":33},"time":{"start":1786988523400,"stop":1786988558522,"duration":35122,"minDuration":427,"maxDuration":5322,"sumDuration":33224}}
+{"reportName":"Playwright — Allure Report","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":33,"unknown":0,"total":33},"time":{"start":1788164868449,"stop":1788164904588,"duration":36139,"minDuration":429,"maxDuration":8154,"sumDuration":34641}}
