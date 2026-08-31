@@ -14,15 +14,15 @@ test.describe('Demo · Checkout — negative (missing fields)', () => {
   });
 
   test('missing last name is rejected', async ({ page }) => {
-    await page.locator('#first-name').fill('Martin');
+    await page.locator('#first-name').fill('Jana');
     await page.locator('#postal-code').fill('84104');
     await page.locator('#continue').click();
     await expect(page.getByTestId('error')).toContainText('Last Name is required');
   });
 
   test('missing zip code is rejected', async ({ page }) => {
-    await page.locator('#first-name').fill('Martin');
-    await page.locator('#last-name').fill('Milacek');
+    await page.locator('#first-name').fill('Jana');
+    await page.locator('#last-name').fill('Novakova');
     await page.locator('#continue').click();
     await expect(page.getByTestId('error')).toContainText('Postal Code is required');
   });

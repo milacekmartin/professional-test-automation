@@ -131,7 +131,7 @@ jobs:
             <parameter><key>CI.Workflow</key><value>${{ github.workflow }}</value></parameter>
             <parameter><key>CI.Run.Number</key><value>#${{ github.run_number }}</value></parameter>
             <parameter><key>CI.Run.Started</key><value>$(date -u +"%Y-%m-%dT%H:%M:%SZ")</value></parameter>
-            <parameter><key>Report.Owner</key><value>Martin Miláček &lt;martin.milacek@professional-test-automation.com&gt;</value></parameter>
+            <parameter><key>Report.Owner</key><value>Professional Test Automation s.r.o. &lt;info@professional-test-automation.com&gt;</value></parameter>
             <parameter><key>Report.Company</key><value>Professional Test Automation s.r.o.</value></parameter>
             <parameter><key>Report.Repository</key><value>${{ github.server_url }}/${{ github.repository }}</value></parameter>
           </environment>

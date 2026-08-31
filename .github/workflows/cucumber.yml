@@ -236,7 +236,7 @@ jobs:
                   <div class="env-item"><dt>Author</dt><dd>${{ github.event.head_commit.author.name || github.actor }}</dd></div>
                   <div class="env-item"><dt>Trigger</dt><dd>${{ github.event_name }}</dd></div>
                   <div class="env-item"><dt>Started</dt><dd>${NOW}</dd></div>
-                  <div class="env-item"><dt>Owner</dt><dd>Martin Miláček</dd></div>
+                  <div class="env-item"><dt>Owner</dt><dd>Professional Test Automation s.r.o.</dd></div>
                 </dl>
               </section>
 

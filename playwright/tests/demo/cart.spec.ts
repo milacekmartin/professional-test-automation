@@ -22,8 +22,8 @@ test('Demo · Complete full checkout', async ({ page }) => {
   await page.locator('.shopping_cart_link').click();
   await expect(page).toHaveURL(/\/cart\.html$/);
   await page.locator('#checkout').click();
-  await page.locator('#first-name').fill('Martin');
-  await page.locator('#last-name').fill('Milacek');
+  await page.locator('#first-name').fill('Jana');
+  await page.locator('#last-name').fill('Novakova');
   await page.locator('#postal-code').fill('84104');
   await page.locator('#continue').click();
   await expect(page).toHaveURL(/\/checkout-step-two\.html$/);

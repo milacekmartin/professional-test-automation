@@ -12,7 +12,7 @@ Feature: Shopping cart and checkout
     When I add "Sauce Labs Backpack" to the cart
     And I open the cart
     Then the cart should contain 1 item
-    When I proceed to checkout with "Martin" "Milacek" zip "84104"
+    When I proceed to checkout with "Jana" "Novakova" zip "84104"
     And I finish the order
     Then I should see a confirmation containing "Thank you for your order"
 
@@ -36,5 +36,5 @@ Feature: Shopping cart and checkout
   Scenario: Checkout form rejects missing zip code
     When I add "Sauce Labs Backpack" to the cart
     And I open the cart
-    And I proceed to checkout with "Martin" "Milacek" zip ""
+    And I proceed to checkout with "Jana" "Novakova" zip ""
     Then I should see an error message containing "Postal Code is required"

@@ -21,8 +21,8 @@ describe('Demo · Cart + checkout — positive', () => {
     cy.get('.shopping_cart_link').click();
     cy.url().should('include', '/cart.html');
     cy.get('#checkout').click();
-    cy.get('#first-name').type('Martin');
-    cy.get('#last-name').type('Milacek');
+    cy.get('#first-name').type('Jana');
+    cy.get('#last-name').type('Novakova');
     cy.get('#postal-code').type('84104');
     cy.get('#continue').click();
     cy.url().should('include', '/checkout-step-two.html');

@@ -14,15 +14,15 @@ describe('Demo · Checkout — negative (missing fields)', () => {
   });
 
   it('missing last name is rejected', () => {
-    cy.get('#first-name').type('Martin');
+    cy.get('#first-name').type('Jana');
     cy.get('#postal-code').type('84104');
     cy.get('#continue').click();
     cy.get('[data-test="error"]').should('contain.text', 'Last Name is required');
   });
 
   it('missing zip code is rejected', () => {
-    cy.get('#first-name').type('Martin');
-    cy.get('#last-name').type('Milacek');
+    cy.get('#first-name').type('Jana');
+    cy.get('#last-name').type('Novakova');
     cy.get('#continue').click();
     cy.get('[data-test="error"]').should('contain.text', 'Postal Code is required');
   });

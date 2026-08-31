@@ -40,7 +40,7 @@ const METADATA = {
     'Target application': 'saucedemo.com (Sauce Labs demo storefront)',
     'Base URL': baseUrl,
     'Browsers': 'Chromium + Firefox + WebKit',
-    'Owner': 'Martin Miláček',
+    'Owner': 'Professional Test Automation s.r.o.',
     'Company': 'Professional Test Automation s.r.o.',
     'Node.js': process.version,
     'Executor': process.env.CI ? 'GitHub Actions' : 'Local',

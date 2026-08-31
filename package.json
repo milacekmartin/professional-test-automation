@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "Automation testing",
     "main": "cypress/support/e2e.ts",
-    "author": "Martin Milacek",
+    "author": "Professional Test Automation s.r.o.",
     "license": "ISC",
     "scripts": {
         "cy:test:open": "cypress open --env configFile=test",
