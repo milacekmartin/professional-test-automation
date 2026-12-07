@@ -1,0 +1,2 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"failed","Mon Dec 07 14:48:15 UTC 2026","Mon Dec 07 14:48:20 UTC 2026","5407","Demo · Intentional bug","","","","","finds a regression (expected-to-fail demo)",""
