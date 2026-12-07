@@ -1,1 +1,1 @@
-{"name":"Playwright — Allure Report","stats":{"failed":3,"broken":0,"skipped":0,"passed":30,"unknown":0,"total":33},"status":"failed","duration":34071,"createdAt":1796657058579,"plugin":"Allure2","meta":{"reportId":"9f4df193-d59e-4894-ae30-38ef0c3003a0","singleFile":false}}
+{"name":"Playwright — Allure Report","stats":{"failed":0,"broken":0,"skipped":0,"passed":33,"unknown":0,"total":33},"status":"passed","duration":36398,"createdAt":1796657713559,"plugin":"Allure2","meta":{"reportId":"28f18763-019f-438f-ae63-0d57a1a84f6e","singleFile":false}}
