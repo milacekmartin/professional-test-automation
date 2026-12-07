@@ -29,6 +29,11 @@ export class InventoryPage {
      */
     async verifyProductList() {
         const items = this.page.getByTestId(InventorySelectors.item)
+
+        // count() does not wait. Straight after the login click the list is not
+        // rendered yet, so it returned 0 and the assertion below failed. Wait
+        // for the first card with a web-first assertion before counting.
+        await expect(items.first()).toBeVisible()
         const count = await items.count()
 
         expect(count).toBeGreaterThan(0)
@@ -39,7 +44,9 @@ export class InventoryPage {
             await expect(item.locator('img.inventory_item_img')).toBeVisible()
             await expect(item.getByTestId(InventorySelectors.itemDesc)).toBeVisible()
             await expect(item.getByTestId(InventorySelectors.itemPrice)).toContainText('$')
-            await expect(item.getByRole('button')).toHaveText('Add to cart')
+            // The image and title links carry role="button" too, so the role has
+            // to be narrowed by name or the locator matches three elements.
+            await expect(item.getByRole('button', { name: 'Add to cart' })).toBeVisible()
         }
     }
 
@@ -50,6 +57,7 @@ export class InventoryPage {
      */
     async addAllItems() {
         const items = this.page.getByTestId(InventorySelectors.item)
+        await expect(items.first()).toBeVisible()
         const count = await items.count()
 
         for (let i = 0; i < count; i++) {

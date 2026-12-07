@@ -33,7 +33,14 @@ export class CheckoutOverviewPage {
      */
     async verifyPricesMatchCart() {
         const items = this.page.getByTestId(OverviewSelectors.item)
+
+        // The URL changes before the summary is rendered and count() does not
+        // wait, so it returned 0 and the totals below were compared against 0.
+        // Wait for the first row, then make an empty list fail loudly here
+        // instead of surfacing later as a confusing price mismatch.
+        await expect(items.first()).toBeVisible()
         const count = await items.count()
+        expect(count).toBeGreaterThan(0)
 
         let total = 0
 
