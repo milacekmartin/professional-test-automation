@@ -1,2 +1,7 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"failed","Mon Dec 07 14:48:15 UTC 2026","Mon Dec 07 14:48:20 UTC 2026","5407","Demo · Intentional bug","","","","","finds a regression (expected-to-fail demo)",""
+"passed","Mon Dec 07 14:50:06 UTC 2026","Mon Dec 07 14:50:07 UTC 2026","1118","Demo · Login — valid","","","","","standard_user logs in and lands on the inventory page",""
+"passed","Mon Dec 07 14:50:11 UTC 2026","Mon Dec 07 14:50:12 UTC 2026","959","Demo · Cart + checkout — positive","","","","","adds Sauce Labs Backpack to cart",""
+"passed","Mon Dec 07 14:50:08 UTC 2026","Mon Dec 07 14:50:09 UTC 2026","896","Demo · Login — negative","","","","","locked_out_user is rejected",""
+"passed","Mon Dec 07 14:50:10 UTC 2026","Mon Dec 07 14:50:10 UTC 2026","146","Demo · Login — negative","","","","","empty username shows error",""
+"passed","Mon Dec 07 14:50:12 UTC 2026","Mon Dec 07 14:50:14 UTC 2026","1715","Demo · Cart + checkout — positive","","","","","completes a full checkout",""
+"passed","Mon Dec 07 14:50:09 UTC 2026","Mon Dec 07 14:50:10 UTC 2026","621","Demo · Login — negative","","","","","wrong password is rejected",""
