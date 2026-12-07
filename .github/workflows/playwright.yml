@@ -24,7 +24,12 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Pinned on purpose. `ubuntu-latest` moved to Ubuntu 26.04, which the locked
+    # Playwright (1.57.0) refuses: "Playwright does not support chromium on
+    # ubuntu26.04-x64". The browser install step failed before any test ran, and
+    # the website's status badge turned red. Move this forward together with a
+    # Playwright upgrade, not on its own.
+    runs-on: ubuntu-24.04
 
     defaults:
       run:
