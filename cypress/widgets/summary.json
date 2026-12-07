@@ -1,1 +1,1 @@
-{"reportName":"Cypress — Allure Report","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":6,"unknown":0,"total":6},"time":{"start":1796654554951,"stop":1796654562784,"duration":7833,"minDuration":163,"maxDuration":1709,"sumDuration":5325}}
+{"reportName":"Cypress — Allure Report","testRuns":[],"statistic":{"failed":1,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":1},"time":{"start":1796654895421,"stop":1796654900828,"duration":5407,"minDuration":5407,"maxDuration":5407,"sumDuration":5407}}
